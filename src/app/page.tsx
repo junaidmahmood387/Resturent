@@ -4,7 +4,7 @@ import { Hero } from "@/components/home/Hero";
 import { Intro } from "@/components/home/Intro";
 import { Marquee } from "@/components/home/Marquee";
 import { ReserveBand } from "@/components/home/ReserveBand";
-import { SignatureDishes } from "@/components/home/SignatureDishes";
+import { SignatureRing } from "@/components/home/SignatureRing";
 import { Testimonials } from "@/components/home/Testimonials";
 import { VisitBand } from "@/components/home/VisitBand";
 import { site } from "@/data/site";
@@ -36,7 +36,7 @@ export default function HomePage() {
       <Hero />
       <Marquee />
       <Intro />
-      <SignatureDishes />
+      <SignatureRing />
       <Evening />
       <ChefNote />
       <Testimonials />

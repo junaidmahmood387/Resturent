@@ -234,3 +234,16 @@ export function featuredDishes() {
     return item;
   });
 }
+
+export const ringIds = ["scallops", "duck", "ribeye", "agnolotti", "cake", "chocolate"] as const;
+
+/** Dishes for the 3D ring on the home page. Each one needs an image. */
+export function ringDishes() {
+  return ringIds.map((id) => {
+    const item = menu.find((dish) => dish.id === id);
+    if (!item?.image) {
+      throw new Error(`Ring dish missing or without an image: ${id}`);
+    }
+    return item;
+  });
+}
